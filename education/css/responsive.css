@@ -1,0 +1,237 @@
+/* Tablet Styles */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .container {
+        padding: 0 30px;
+    }
+    
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .program-cards,
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .hero {
+        height: 60vh;
+        min-height: 400px;
+    }
+    
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    
+    .hero p {
+        font-size: 0.9rem;
+        padding: 0 20px;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        gap: 15px;
+        padding: 0 20px;
+    }
+    
+    .hero-buttons .btn {
+        width: 100%;
+    }
+    
+    .stats {
+        padding: 40px 0;
+    }
+    
+    .stat-box {
+        padding: 20px;
+    }
+    
+    .stat-box h3 {
+        font-size: 1.5rem;
+    }
+    
+    .featured-programs,
+    .success-stories,
+    .cta-section {
+        padding: 50px 0;
+    }
+    
+    .featured-programs h2,
+    .success-stories h2 {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+    }
+    
+    .program-cards,
+    .stories-slider,
+    .team-grid,
+    .scholarships-grid,
+    .program-components,
+    .resources-grid,
+    .involvement-options {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .card,
+    .story-card,
+    .team-member,
+    .scholarship-card,
+    .component,
+    .resource-card,
+    .option {
+        padding: 20px;
+    }
+    
+    .page-header {
+        padding: 60px 0 40px;
+    }
+    
+    .page-header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .about-mission,
+    .team-section,
+    .donate-section,
+    .volunteer-section,
+    .scholarships-section,
+    .contact-section,
+    .dashboard-section {
+        padding: 50px 0;
+    }
+    
+    .about-grid {
+        gap: 30px;
+    }
+    
+    .donate-grid,
+    .volunteer-grid,
+    .contact-grid {
+        gap: 30px;
+    }
+    
+    .donate-form,
+    .volunteer-form,
+    .contact-form,
+    .auth-box {
+        padding: 20px;
+    }
+    
+    .scholarship-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .amount {
+        margin-top: 10px;
+    }
+    
+    .dashboard-grid {
+        gap: 20px;
+    }
+    
+    .dashboard-card {
+        margin-bottom: 20px;
+    }
+    
+    .card-header {
+        padding: 15px;
+    }
+    
+    .card-body {
+        padding: 15px;
+    }
+    
+    .auth-section {
+        padding: 50px 0;
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+    
+    .stat-box h3 {
+        font-size: 1.2rem;
+    }
+    
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+    
+    .impact-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .impact-item i {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+    
+    .info-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .info-item i {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+}
+
+/* Landscape Mode */
+@media (max-width: 768px) and (orientation: landscape) {
+    .hero {
+        height: auto;
+        min-height: 100vh;
+        padding: 100px 0;
+    }
+    
+    .navbar-menu {
+        max-height: 80vh;
+        overflow-y: auto;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .navbar,
+    .footer,
+    .hero-buttons,
+    .cta-section,
+    .social-links,
+    .newsletter-form {
+        display: none;
+    }
+    
+    body {
+        font-size: 12pt;
+        color: #000;
+    }
+    
+    .container {
+        max-width: 100%;
+        padding: 0;
+    }
+    
+    a {
+        text-decoration: none;
+        color: #000;
+    }
+}
